@@ -1,4 +1,4 @@
-* [Spencer's page](https://github.com/sarahpettigrew/IT115-WikiPractice/wiki/Spencer's-Page)
-* Joe's page
-* Kyle's page
-* [Sarah's page](https://github.com/sarahpettigrew/IT115-WikiPractice/wiki/Sarah's-Page)
+* [Spencer's Page](https://github.com/sarahpettigrew/IT115-WikiPractice/wiki/Spencer's-Page)
+* Joe's Page
+* Kyle's Page
+* [Sarah's Page](https://github.com/sarahpettigrew/IT115-WikiPractice/wiki/Sarah's-Page)
