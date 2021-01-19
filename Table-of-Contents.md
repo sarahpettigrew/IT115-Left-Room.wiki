@@ -5,8 +5,8 @@
 
 **Pick from the following options. When you decide on which one to do, please update the Table of Contents 
 to show your name and the topic so we know who is doing what and what options we have left!
-LAMP
-MEAN
-MERN
-MEVN
-Serverless
+* LAMP
+* ~~MEAN~~
+* MERN
+* MEVN
+* Serverless
