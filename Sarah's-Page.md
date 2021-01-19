@@ -5,6 +5,7 @@ MEAN includes:
 * Express
 * AngularJS
 * Node.js
+
 Best use: cloud-hosted applications
 Positives:  flexible and scalable
 
