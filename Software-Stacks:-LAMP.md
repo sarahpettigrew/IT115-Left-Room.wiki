@@ -10,3 +10,9 @@ Variations include:
     LAPP (Linux/Apache/PostgreSQL/PHP): a PostgreSQL database variation that’s optimized for enterprise-level projects.
     MAMP (Mac OS X/Apache/MySQL/PHP): A MacOS X operating system variation, it’s available for both Windows and Mac.
     XAMPP (Linux, Mac OS X, Windows/Apache/MySQL/PHP, Perl): A more complete bundle, it  includes an FTP server, which is cross-platform, able to run on Linux, Windows, and Mac operating systems.
+
+
+
+
+
+(Spencer's page)
