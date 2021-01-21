@@ -11,7 +11,7 @@ Most applications deal with storing and manipulating data, so a database is usua
 The application must also output data to the user and so it needs a front-end as well. For a web application this is a web server such as Apache, Nginx, Lighttpd, Yaws, Node.js, or Windows IIS.
 
 The stack may contain more components as well which allow for the user to easily interact with the application. Things like data visualization, interface presentation, multimedia streaming, and more advanced functionality can be added to the stack.
-
+-Joe 
 Certain combinations of these elements can provide benefits such as stability, performance, security, or compatibility. Certain stacks have become popular for common tasks, such as the LAMP stack for designing simple web applications or deploying content management software such as Wordpress or forum software like PHPBB.
 
 More advanced applications require more specialized stacks such as the PLONK stack, which utilizes Kubernetes to distribute complex tasks among many computers. 
