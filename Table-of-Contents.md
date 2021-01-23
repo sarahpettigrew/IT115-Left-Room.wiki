@@ -1,5 +1,5 @@
 * [Software Stacks: LAMP](https://github.com/sarahpettigrew/IT115-WikiPractice/wiki/Spencer's-Page)
-* [BCHS Stack -- Joe's Page](https://github.com/sarahpettigrew/IT115-WikiPractice/wiki/Joe's-Page)
+* [BCHS Stack -- Joe's Page](https://github.com/sarahpettigrew/IT115-Left-Room/wiki/BCHS-Stack)
 * [Kyle's Page](https://github.com/sarahpettigrew/IT115-WikiPractice/wiki/Kyle's-Page)
 * [MEAN stack -- Sarah's Page](https://github.com/sarahpettigrew/IT115-WikiPractice/wiki/Sarah's-Page)
 
