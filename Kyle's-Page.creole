@@ -1,0 +1,8 @@
+#BCHS is an open source software stack for web applications.
+#BCHS = BSD, C, httpd, SQLite.
+##OpenBSD. World-renowned for its focus on security and documentation. Reliable six-month releases. Binary patching. It takes the guess-work out of your environment
+##C is a straightforward, non-mustachioed language. It has full access to the kernel's system calls and a massive set of development tools and libraries.
+##httpd(8) OpenBSD's home-grown web server. If you need more features for your web application, submit a patch.
+##SQLite is a "self-contained, embeddable, zero-configuration" database. It's a practical solution for the majority of database needs. Just pkg_add sqlite3 and you're ready.
+
+https://learnbchs.org/
